@@ -565,3 +565,73 @@ You can say:
 - It is the underlying foundation for all online communication in the project.
 - It connects the browser, backend, databases, cache, email server, SMS gateway, and external APIs.
 - It explains how a distributed application can work reliably across different machines and services.
+
+## Staging & Rollout Notes (draft rev 1)
+
+- [ ] 01. Validate JWT expiry for canary (rev 1).
+- [ ] 02. Confirm DNS TTLs for failover (rev 1).
+- [ ] 03. Verify WebSocket upgrades for internal (rev 1).
+- [ ] 04. Validate request timeouts for production (rev 1).
+- [ ] 05. Validate JWT expiry for preview (rev 1).
+- [ ] 06. Confirm DNS TTLs for edge (rev 1).
+- [ ] 07. Verify WebSocket upgrades for staging (rev 1).
+- [ ] 08. Validate request timeouts for regional (rev 1).
+- [ ] 09. Validate JWT expiry for canary (rev 1).
+- [ ] 10. Confirm DNS TTLs for failover (rev 1).
+- [ ] 11. Verify WebSocket upgrades for internal (rev 1).
+- [ ] 12. Validate request timeouts for production (rev 1).
+- [ ] 13. Validate JWT expiry for preview (rev 1).
+- [ ] 14. Confirm DNS TTLs for edge (rev 1).
+- [ ] 15. Verify WebSocket upgrades for staging (rev 1).
+- [ ] 16. Validate request timeouts for regional (rev 1).
+- [ ] 17. Validate JWT expiry for canary (rev 1).
+- [ ] 18. Confirm DNS TTLs for failover (rev 1).
+- [ ] 19. Verify WebSocket upgrades for internal (rev 1).
+- [ ] 20. Validate request timeouts for production (rev 1).
+- [ ] 21. Validate JWT expiry for preview (rev 1).
+- [ ] 22. Confirm DNS TTLs for edge (rev 1).
+- [ ] 23. Verify WebSocket upgrades for staging (rev 1).
+- [ ] 24. Validate request timeouts for regional (rev 1).
+- [ ] 25. Validate JWT expiry for canary (rev 1).
+- [ ] 26. Confirm DNS TTLs for failover (rev 1).
+- [ ] 27. Verify WebSocket upgrades for internal (rev 1).
+- [ ] 28. Validate request timeouts for production (rev 1).
+- [ ] 29. Validate JWT expiry for preview (rev 1).
+- [ ] 30. Confirm DNS TTLs for edge (rev 1).
+- [ ] 31. Verify WebSocket upgrades for staging (rev 1).
+- [ ] 32. Validate request timeouts for regional (rev 1).
+- [ ] 33. Validate JWT expiry for canary (rev 1).
+- [ ] 34. Confirm DNS TTLs for failover (rev 1).
+- [ ] 35. Verify WebSocket upgrades for internal (rev 1).
+- [ ] 36. Validate request timeouts for production (rev 1).
+- [ ] 37. Validate JWT expiry for preview (rev 1).
+- [ ] 38. Confirm DNS TTLs for edge (rev 1).
+- [ ] 39. Verify WebSocket upgrades for staging (rev 1).
+- [ ] 40. Validate request timeouts for regional (rev 1).
+- [ ] 41. Validate JWT expiry for canary (rev 1).
+- [ ] 42. Confirm DNS TTLs for failover (rev 1).
+- [ ] 43. Verify WebSocket upgrades for internal (rev 1).
+- [ ] 44. Validate request timeouts for production (rev 1).
+- [ ] 45. Validate JWT expiry for preview (rev 1).
+- [ ] 46. Confirm DNS TTLs for edge (rev 1).
+- [ ] 47. Verify WebSocket upgrades for staging (rev 1).
+- [ ] 48. Validate request timeouts for regional (rev 1).
+- [ ] 49. Validate JWT expiry for canary (rev 1).
+- [ ] 50. Confirm DNS TTLs for failover (rev 1).
+- [ ] 51. Verify WebSocket upgrades for internal (rev 1).
+- [ ] 52. Validate request timeouts for production (rev 1).
+- [ ] 53. Validate JWT expiry for preview (rev 1).
+- [ ] 54. Confirm DNS TTLs for edge (rev 1).
+- [ ] 55. Verify WebSocket upgrades for staging (rev 1).
+- [ ] 56. Validate request timeouts for regional (rev 1).
+- [ ] 57. Validate JWT expiry for canary (rev 1).
+- [ ] 58. Confirm DNS TTLs for failover (rev 1).
+- [ ] 59. Verify WebSocket upgrades for internal (rev 1).
+- [ ] 60. Validate request timeouts for production (rev 1).
+- [ ] 61. Validate JWT expiry for preview (rev 1).
+- [ ] 62. Confirm DNS TTLs for edge (rev 1).
+- [ ] 63. Verify WebSocket upgrades for staging (rev 1).
+- [ ] 64. Validate request timeouts for regional (rev 1).
+- [ ] 65. Validate JWT expiry for canary (rev 1).
+- [ ] 66. Confirm DNS TTLs for failover (rev 1).
+- [ ] 67. Verify WebSocket upgrades for internal (rev 1).
