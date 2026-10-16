@@ -90,4 +90,4 @@ Gemini uses `GEMINI_MODEL` (default `gemini-3.5-flash-lite`) in both AI services
 Route comparison evaluates hazards against every route segment, loads active corridor reports and compares reasonable bypass alternatives. “Lower estimated risk” describes a report-based heuristic; missing reports or a zero score do not establish safety. Directions require a configured Mapbox token and connectivity; no navigable road is invented when configuration is absent.
 
 Text and image/location assessment outputs support review and do not establish report truth or automatically penalize an author. Image assessment fetches are restricted to the configured Cloudinary origin. For local development only, `ALLOW_DEV_OTP=true` can return an OTP when SMTP fails, and `MONGODB_LOCAL_FALLBACK_ENABLED=true` can select a local database if the configured one fails; both additionally require `NODE_ENV=development` and default to disabled.
-<!-- TODO: extract shared helper once routes stabilize -->
+<!-- FIXME: revisit retry backoff after load testing -->
