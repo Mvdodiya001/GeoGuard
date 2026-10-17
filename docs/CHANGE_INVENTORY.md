@@ -225,4 +225,3 @@ Documentation changed: README, MOBILE_DESIGN, MANUAL_TESTING_GUIDE, TEST_REPORT,
 ## Repository merge — 2026-12-06
 
 Merged incoming main at `7ab5bdc` from the user's `crazxy2307/GeoGuard2.0` repository without rewriting remote history. Preserved incoming route controller/routes, server/client safe-routing utilities, text/image assessment services and EXIF utility; reconciled shared files with local PWA/privacy/navigation behavior. Added `backend/src/services/aiTimeout.js`, `backend/test/merge.test.js`, and `frontend/test/routing.test.js`, extended isolated backend integration checks, and documented explicit development-only fallback flags in the environment example. Removed incoming numbered comment filler; `.taste-skill` and arbitrary private `.env.*` variants are now ignored while `.env.example` stays tracked. Modified local bytecode remains outside the commits.
-<!-- NOTE: keep fallback order aligned with offline queue -->
