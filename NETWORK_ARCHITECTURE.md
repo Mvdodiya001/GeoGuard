@@ -566,72 +566,72 @@ You can say:
 - It connects the browser, backend, databases, cache, email server, SMS gateway, and external APIs.
 - It explains how a distributed application can work reliably across different machines and services.
 
-## Staging & Rollout Notes (draft rev 1)
+## Staging & Rollout Notes (draft rev 2)
 
-- [ ] 01. Validate JWT expiry for canary (rev 1).
-- [ ] 02. Confirm DNS TTLs for failover (rev 1).
-- [ ] 03. Verify WebSocket upgrades for internal (rev 1).
-- [ ] 04. Validate request timeouts for production (rev 1).
-- [ ] 05. Validate JWT expiry for preview (rev 1).
-- [ ] 06. Confirm DNS TTLs for edge (rev 1).
-- [ ] 07. Verify WebSocket upgrades for staging (rev 1).
-- [ ] 08. Validate request timeouts for regional (rev 1).
-- [ ] 09. Validate JWT expiry for canary (rev 1).
-- [ ] 10. Confirm DNS TTLs for failover (rev 1).
-- [ ] 11. Verify WebSocket upgrades for internal (rev 1).
-- [ ] 12. Validate request timeouts for production (rev 1).
-- [ ] 13. Validate JWT expiry for preview (rev 1).
-- [ ] 14. Confirm DNS TTLs for edge (rev 1).
-- [ ] 15. Verify WebSocket upgrades for staging (rev 1).
-- [ ] 16. Validate request timeouts for regional (rev 1).
-- [ ] 17. Validate JWT expiry for canary (rev 1).
-- [ ] 18. Confirm DNS TTLs for failover (rev 1).
-- [ ] 19. Verify WebSocket upgrades for internal (rev 1).
-- [ ] 20. Validate request timeouts for production (rev 1).
-- [ ] 21. Validate JWT expiry for preview (rev 1).
-- [ ] 22. Confirm DNS TTLs for edge (rev 1).
-- [ ] 23. Verify WebSocket upgrades for staging (rev 1).
-- [ ] 24. Validate request timeouts for regional (rev 1).
-- [ ] 25. Validate JWT expiry for canary (rev 1).
-- [ ] 26. Confirm DNS TTLs for failover (rev 1).
-- [ ] 27. Verify WebSocket upgrades for internal (rev 1).
-- [ ] 28. Validate request timeouts for production (rev 1).
-- [ ] 29. Validate JWT expiry for preview (rev 1).
-- [ ] 30. Confirm DNS TTLs for edge (rev 1).
-- [ ] 31. Verify WebSocket upgrades for staging (rev 1).
-- [ ] 32. Validate request timeouts for regional (rev 1).
-- [ ] 33. Validate JWT expiry for canary (rev 1).
-- [ ] 34. Confirm DNS TTLs for failover (rev 1).
-- [ ] 35. Verify WebSocket upgrades for internal (rev 1).
-- [ ] 36. Validate request timeouts for production (rev 1).
-- [ ] 37. Validate JWT expiry for preview (rev 1).
-- [ ] 38. Confirm DNS TTLs for edge (rev 1).
-- [ ] 39. Verify WebSocket upgrades for staging (rev 1).
-- [ ] 40. Validate request timeouts for regional (rev 1).
-- [ ] 41. Validate JWT expiry for canary (rev 1).
-- [ ] 42. Confirm DNS TTLs for failover (rev 1).
-- [ ] 43. Verify WebSocket upgrades for internal (rev 1).
-- [ ] 44. Validate request timeouts for production (rev 1).
-- [ ] 45. Validate JWT expiry for preview (rev 1).
-- [ ] 46. Confirm DNS TTLs for edge (rev 1).
-- [ ] 47. Verify WebSocket upgrades for staging (rev 1).
-- [ ] 48. Validate request timeouts for regional (rev 1).
-- [ ] 49. Validate JWT expiry for canary (rev 1).
-- [ ] 50. Confirm DNS TTLs for failover (rev 1).
-- [ ] 51. Verify WebSocket upgrades for internal (rev 1).
-- [ ] 52. Validate request timeouts for production (rev 1).
-- [ ] 53. Validate JWT expiry for preview (rev 1).
-- [ ] 54. Confirm DNS TTLs for edge (rev 1).
-- [ ] 55. Verify WebSocket upgrades for staging (rev 1).
-- [ ] 56. Validate request timeouts for regional (rev 1).
-- [ ] 57. Validate JWT expiry for canary (rev 1).
-- [ ] 58. Confirm DNS TTLs for failover (rev 1).
-- [ ] 59. Verify WebSocket upgrades for internal (rev 1).
-- [ ] 60. Validate request timeouts for production (rev 1).
-- [ ] 61. Validate JWT expiry for preview (rev 1).
-- [ ] 62. Confirm DNS TTLs for edge (rev 1).
-- [ ] 63. Verify WebSocket upgrades for staging (rev 1).
-- [ ] 64. Validate request timeouts for regional (rev 1).
-- [ ] 65. Validate JWT expiry for canary (rev 1).
-- [ ] 66. Confirm DNS TTLs for failover (rev 1).
-- [ ] 67. Verify WebSocket upgrades for internal (rev 1).
+- [ ] 01. Check Redis failover for internal (rev 2).
+- [ ] 02. Validate mTLS certificates for production (rev 2).
+- [ ] 03. Confirm SMS provider failover for preview (rev 2).
+- [ ] 04. Check queue backpressure for edge (rev 2).
+- [ ] 05. Check Redis failover for staging (rev 2).
+- [ ] 06. Validate mTLS certificates for regional (rev 2).
+- [ ] 07. Confirm SMS provider failover for canary (rev 2).
+- [ ] 08. Check queue backpressure for failover (rev 2).
+- [ ] 09. Check Redis failover for internal (rev 2).
+- [ ] 10. Validate mTLS certificates for production (rev 2).
+- [ ] 11. Confirm SMS provider failover for preview (rev 2).
+- [ ] 12. Check queue backpressure for edge (rev 2).
+- [ ] 13. Check Redis failover for staging (rev 2).
+- [ ] 14. Validate mTLS certificates for regional (rev 2).
+- [ ] 15. Confirm SMS provider failover for canary (rev 2).
+- [ ] 16. Check queue backpressure for failover (rev 2).
+- [ ] 17. Check Redis failover for internal (rev 2).
+- [ ] 18. Validate mTLS certificates for production (rev 2).
+- [ ] 19. Confirm SMS provider failover for preview (rev 2).
+- [ ] 20. Check queue backpressure for edge (rev 2).
+- [ ] 21. Check Redis failover for staging (rev 2).
+- [ ] 22. Validate mTLS certificates for regional (rev 2).
+- [ ] 23. Confirm SMS provider failover for canary (rev 2).
+- [ ] 24. Check queue backpressure for failover (rev 2).
+- [ ] 25. Check Redis failover for internal (rev 2).
+- [ ] 26. Validate mTLS certificates for production (rev 2).
+- [ ] 27. Confirm SMS provider failover for preview (rev 2).
+- [ ] 28. Check queue backpressure for edge (rev 2).
+- [ ] 29. Check Redis failover for staging (rev 2).
+- [ ] 30. Validate mTLS certificates for regional (rev 2).
+- [ ] 31. Confirm SMS provider failover for canary (rev 2).
+- [ ] 32. Check queue backpressure for failover (rev 2).
+- [ ] 33. Check Redis failover for internal (rev 2).
+- [ ] 34. Validate mTLS certificates for production (rev 2).
+- [ ] 35. Confirm SMS provider failover for preview (rev 2).
+- [ ] 36. Check queue backpressure for edge (rev 2).
+- [ ] 37. Check Redis failover for staging (rev 2).
+- [ ] 38. Validate mTLS certificates for regional (rev 2).
+- [ ] 39. Confirm SMS provider failover for canary (rev 2).
+- [ ] 40. Check queue backpressure for failover (rev 2).
+- [ ] 41. Check Redis failover for internal (rev 2).
+- [ ] 42. Validate mTLS certificates for production (rev 2).
+- [ ] 43. Confirm SMS provider failover for preview (rev 2).
+- [ ] 44. Check queue backpressure for edge (rev 2).
+- [ ] 45. Check Redis failover for staging (rev 2).
+- [ ] 46. Validate mTLS certificates for regional (rev 2).
+- [ ] 47. Confirm SMS provider failover for canary (rev 2).
+- [ ] 48. Check queue backpressure for failover (rev 2).
+- [ ] 49. Check Redis failover for internal (rev 2).
+- [ ] 50. Validate mTLS certificates for production (rev 2).
+- [ ] 51. Confirm SMS provider failover for preview (rev 2).
+- [ ] 52. Check queue backpressure for edge (rev 2).
+- [ ] 53. Check Redis failover for staging (rev 2).
+- [ ] 54. Validate mTLS certificates for regional (rev 2).
+- [ ] 55. Confirm SMS provider failover for canary (rev 2).
+- [ ] 56. Check queue backpressure for failover (rev 2).
+- [ ] 57. Check Redis failover for internal (rev 2).
+- [ ] 58. Validate mTLS certificates for production (rev 2).
+- [ ] 59. Confirm SMS provider failover for preview (rev 2).
+- [ ] 60. Check queue backpressure for edge (rev 2).
+- [ ] 61. Check Redis failover for staging (rev 2).
+- [ ] 62. Validate mTLS certificates for regional (rev 2).
+- [ ] 63. Confirm SMS provider failover for canary (rev 2).
+- [ ] 64. Check queue backpressure for failover (rev 2).
+- [ ] 65. Check Redis failover for internal (rev 2).
+- [ ] 66. Validate mTLS certificates for production (rev 2).
+- [ ] 67. Confirm SMS provider failover for preview (rev 2).
