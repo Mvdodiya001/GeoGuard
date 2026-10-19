@@ -566,72 +566,72 @@ You can say:
 - It connects the browser, backend, databases, cache, email server, SMS gateway, and external APIs.
 - It explains how a distributed application can work reliably across different machines and services.
 
-## Staging & Rollout Notes (draft rev 2)
+## Staging & Rollout Notes (draft rev 3)
 
-- [ ] 01. Check Redis failover for internal (rev 2).
-- [ ] 02. Validate mTLS certificates for production (rev 2).
-- [ ] 03. Confirm SMS provider failover for preview (rev 2).
-- [ ] 04. Check queue backpressure for edge (rev 2).
-- [ ] 05. Check Redis failover for staging (rev 2).
-- [ ] 06. Validate mTLS certificates for regional (rev 2).
-- [ ] 07. Confirm SMS provider failover for canary (rev 2).
-- [ ] 08. Check queue backpressure for failover (rev 2).
-- [ ] 09. Check Redis failover for internal (rev 2).
-- [ ] 10. Validate mTLS certificates for production (rev 2).
-- [ ] 11. Confirm SMS provider failover for preview (rev 2).
-- [ ] 12. Check queue backpressure for edge (rev 2).
-- [ ] 13. Check Redis failover for staging (rev 2).
-- [ ] 14. Validate mTLS certificates for regional (rev 2).
-- [ ] 15. Confirm SMS provider failover for canary (rev 2).
-- [ ] 16. Check queue backpressure for failover (rev 2).
-- [ ] 17. Check Redis failover for internal (rev 2).
-- [ ] 18. Validate mTLS certificates for production (rev 2).
-- [ ] 19. Confirm SMS provider failover for preview (rev 2).
-- [ ] 20. Check queue backpressure for edge (rev 2).
-- [ ] 21. Check Redis failover for staging (rev 2).
-- [ ] 22. Validate mTLS certificates for regional (rev 2).
-- [ ] 23. Confirm SMS provider failover for canary (rev 2).
-- [ ] 24. Check queue backpressure for failover (rev 2).
-- [ ] 25. Check Redis failover for internal (rev 2).
-- [ ] 26. Validate mTLS certificates for production (rev 2).
-- [ ] 27. Confirm SMS provider failover for preview (rev 2).
-- [ ] 28. Check queue backpressure for edge (rev 2).
-- [ ] 29. Check Redis failover for staging (rev 2).
-- [ ] 30. Validate mTLS certificates for regional (rev 2).
-- [ ] 31. Confirm SMS provider failover for canary (rev 2).
-- [ ] 32. Check queue backpressure for failover (rev 2).
-- [ ] 33. Check Redis failover for internal (rev 2).
-- [ ] 34. Validate mTLS certificates for production (rev 2).
-- [ ] 35. Confirm SMS provider failover for preview (rev 2).
-- [ ] 36. Check queue backpressure for edge (rev 2).
-- [ ] 37. Check Redis failover for staging (rev 2).
-- [ ] 38. Validate mTLS certificates for regional (rev 2).
-- [ ] 39. Confirm SMS provider failover for canary (rev 2).
-- [ ] 40. Check queue backpressure for failover (rev 2).
-- [ ] 41. Check Redis failover for internal (rev 2).
-- [ ] 42. Validate mTLS certificates for production (rev 2).
-- [ ] 43. Confirm SMS provider failover for preview (rev 2).
-- [ ] 44. Check queue backpressure for edge (rev 2).
-- [ ] 45. Check Redis failover for staging (rev 2).
-- [ ] 46. Validate mTLS certificates for regional (rev 2).
-- [ ] 47. Confirm SMS provider failover for canary (rev 2).
-- [ ] 48. Check queue backpressure for failover (rev 2).
-- [ ] 49. Check Redis failover for internal (rev 2).
-- [ ] 50. Validate mTLS certificates for production (rev 2).
-- [ ] 51. Confirm SMS provider failover for preview (rev 2).
-- [ ] 52. Check queue backpressure for edge (rev 2).
-- [ ] 53. Check Redis failover for staging (rev 2).
-- [ ] 54. Validate mTLS certificates for regional (rev 2).
-- [ ] 55. Confirm SMS provider failover for canary (rev 2).
-- [ ] 56. Check queue backpressure for failover (rev 2).
-- [ ] 57. Check Redis failover for internal (rev 2).
-- [ ] 58. Validate mTLS certificates for production (rev 2).
-- [ ] 59. Confirm SMS provider failover for preview (rev 2).
-- [ ] 60. Check queue backpressure for edge (rev 2).
-- [ ] 61. Check Redis failover for staging (rev 2).
-- [ ] 62. Validate mTLS certificates for regional (rev 2).
-- [ ] 63. Confirm SMS provider failover for canary (rev 2).
-- [ ] 64. Check queue backpressure for failover (rev 2).
-- [ ] 65. Check Redis failover for internal (rev 2).
-- [ ] 66. Validate mTLS certificates for production (rev 2).
-- [ ] 67. Confirm SMS provider failover for preview (rev 2).
+- [ ] 01. Review firewall rules for preview (rev 3).
+- [ ] 02. Check load balancer health for edge (rev 3).
+- [ ] 03. Review CORS policy for staging (rev 3).
+- [ ] 04. Confirm TLS termination for regional (rev 3).
+- [ ] 05. Review firewall rules for canary (rev 3).
+- [ ] 06. Check load balancer health for failover (rev 3).
+- [ ] 07. Review CORS policy for internal (rev 3).
+- [ ] 08. Confirm TLS termination for production (rev 3).
+- [ ] 09. Review firewall rules for preview (rev 3).
+- [ ] 10. Check load balancer health for edge (rev 3).
+- [ ] 11. Review CORS policy for staging (rev 3).
+- [ ] 12. Confirm TLS termination for regional (rev 3).
+- [ ] 13. Review firewall rules for canary (rev 3).
+- [ ] 14. Check load balancer health for failover (rev 3).
+- [ ] 15. Review CORS policy for internal (rev 3).
+- [ ] 16. Confirm TLS termination for production (rev 3).
+- [ ] 17. Review firewall rules for preview (rev 3).
+- [ ] 18. Check load balancer health for edge (rev 3).
+- [ ] 19. Review CORS policy for staging (rev 3).
+- [ ] 20. Confirm TLS termination for regional (rev 3).
+- [ ] 21. Review firewall rules for canary (rev 3).
+- [ ] 22. Check load balancer health for failover (rev 3).
+- [ ] 23. Review CORS policy for internal (rev 3).
+- [ ] 24. Confirm TLS termination for production (rev 3).
+- [ ] 25. Review firewall rules for preview (rev 3).
+- [ ] 26. Check load balancer health for edge (rev 3).
+- [ ] 27. Review CORS policy for staging (rev 3).
+- [ ] 28. Confirm TLS termination for regional (rev 3).
+- [ ] 29. Review firewall rules for canary (rev 3).
+- [ ] 30. Check load balancer health for failover (rev 3).
+- [ ] 31. Review CORS policy for internal (rev 3).
+- [ ] 32. Confirm TLS termination for production (rev 3).
+- [ ] 33. Review firewall rules for preview (rev 3).
+- [ ] 34. Check load balancer health for edge (rev 3).
+- [ ] 35. Review CORS policy for staging (rev 3).
+- [ ] 36. Confirm TLS termination for regional (rev 3).
+- [ ] 37. Review firewall rules for canary (rev 3).
+- [ ] 38. Check load balancer health for failover (rev 3).
+- [ ] 39. Review CORS policy for internal (rev 3).
+- [ ] 40. Confirm TLS termination for production (rev 3).
+- [ ] 41. Review firewall rules for preview (rev 3).
+- [ ] 42. Check load balancer health for edge (rev 3).
+- [ ] 43. Review CORS policy for staging (rev 3).
+- [ ] 44. Confirm TLS termination for regional (rev 3).
+- [ ] 45. Review firewall rules for canary (rev 3).
+- [ ] 46. Check load balancer health for failover (rev 3).
+- [ ] 47. Review CORS policy for internal (rev 3).
+- [ ] 48. Confirm TLS termination for production (rev 3).
+- [ ] 49. Review firewall rules for preview (rev 3).
+- [ ] 50. Check load balancer health for edge (rev 3).
+- [ ] 51. Review CORS policy for staging (rev 3).
+- [ ] 52. Confirm TLS termination for regional (rev 3).
+- [ ] 53. Review firewall rules for canary (rev 3).
+- [ ] 54. Check load balancer health for failover (rev 3).
+- [ ] 55. Review CORS policy for internal (rev 3).
+- [ ] 56. Confirm TLS termination for production (rev 3).
+- [ ] 57. Review firewall rules for preview (rev 3).
+- [ ] 58. Check load balancer health for edge (rev 3).
+- [ ] 59. Review CORS policy for staging (rev 3).
+- [ ] 60. Confirm TLS termination for regional (rev 3).
+- [ ] 61. Review firewall rules for canary (rev 3).
+- [ ] 62. Check load balancer health for failover (rev 3).
+- [ ] 63. Review CORS policy for internal (rev 3).
+- [ ] 64. Confirm TLS termination for production (rev 3).
+- [ ] 65. Review firewall rules for preview (rev 3).
+- [ ] 66. Check load balancer health for edge (rev 3).
+- [ ] 67. Review CORS policy for staging (rev 3).
