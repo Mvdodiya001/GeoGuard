@@ -117,4 +117,3 @@ Final inspector: light settings **0 FAIL / 4 WARN**, dark menu **0 FAIL / 5 WARN
 - Font fallback (dark): this isolated capture did not load the remote Google font and used the explicit system fallback. The layout remains usable without that network resource; this capture is not proof that Geist loaded. Local font packaging remains a possible follow-up.
 
 Scoped source lint reports **0 FAIL / 2 WARN**; both are `box-shadow: none` declarations that remove inherited shadows. Existing brand colors are retained. Browser tests and the physical phone check independently confirm no page overflow; photo/authentication/SOS confirmations retain modal behavior. Full screen-reader, keyboard/rotation and outdoor readability acceptance remain open.
-<!-- TODO: remove temporary compatibility check after migration -->
