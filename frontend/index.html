@@ -1,0 +1,97 @@
+<!-- HTML document for GeoGuard frontend application -->
+<!doctype html>
+<!-- Root HTML element with English language and dark theme class -->
+<html lang="en" class="dark">
+  <!-- Head section containing metadata and external resources -->
+  <head>
+    <!-- Character encoding for UTF-8 -->
+    <meta charset="UTF-8" />
+    <meta name="referrer" content="no-referrer" />
+    <!-- Favicon link -->
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <!-- Viewport meta: notch-aware, and the on-screen keyboard resizes the layout so forms stay visible -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover, interactive-widget=resizes-content" />
+    <!-- Theme color for mobile browsers -->
+    <meta name="theme-color" content="#0B0F1A" />
+    <script>
+      // Apply the saved choice before the application paints, including standalone launch.
+      try {
+        const theme = JSON.parse(localStorage.getItem('geoguard-store'))?.state?.theme === 'light' ? 'light' : 'dark';
+        document.documentElement.className = theme;
+        document.documentElement.style.colorScheme = theme;
+        document.documentElement.style.setProperty('--bg', theme === 'light' ? '240 244 248' : '11 15 26');
+        document.querySelector('meta[name="theme-color"]').content = theme === 'light' ? '#F0F4F8' : '#0B0F1A';
+      } catch { /* Storage may be disabled; retain the default dark appearance. */ }
+    </script>
+    <!-- Page description -->
+    <meta
+      name="description"
+      content="GeoGuard — Real-Time Safety Intelligence Platform"
+    />
+    <!-- Page title -->
+    <title>GeoGuard</title>
+    <link rel="manifest" href="/manifest.webmanifest" />
+    <link rel="apple-touch-icon" href="/icons/apple-touch-icon.png" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-title" content="GeoGuard" />
+    <!-- Content draws under the iOS status bar; safe-area insets keep controls clear of it. -->
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+    <meta name="color-scheme" content="dark light" />
+    <!-- Preconnect to Google Fonts for faster loading -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <!-- Google Fonts stylesheet for Geist and Geist Mono fonts -->
+    <link
+      href="https://fonts.googleapis.com/css2?family=Geist:wght@300;400;500;600;700;800;900&family=Geist+Mono:wght@400;500;600&display=swap"
+      rel="stylesheet"
+    />
+    <!-- Map styles are bundled locally for offline startup. -->
+    <!-- Inline styles for global CSS reset and theming -->
+    <style>
+      /* CSS reset and box-sizing */
+      * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+      }
+      /* Full height and width for html, body, and root div */
+      html,
+      body,
+      #root {
+        height: 100%;
+        width: 100%;
+        overflow: hidden;
+        background-color: rgb(var(--bg, 11 15 26));
+        font-family: "Geist", "Inter", system-ui, sans-serif;
+        -webkit-font-smoothing: antialiased;
+      }
+      /* Inherit font for Mapbox elements */
+      .mapboxgl-map {
+        font: inherit;
+      }
+      /* Custom scrollbar styling */
+      ::-webkit-scrollbar {
+        width: 4px;
+        height: 4px;
+      }
+      ::-webkit-scrollbar-track {
+        background: transparent;
+      }
+      ::-webkit-scrollbar-thumb {
+        background: rgba(255, 255, 255, 0.2);
+        border-radius: 2px;
+      }
+      ::-webkit-scrollbar-thumb:hover {
+        background: rgba(255, 255, 255, 0.3);
+      }
+    </style>
+  </head>
+  <!-- Body section -->
+  <body>
+    <!-- Root div where React app will mount -->
+    <div id="root"></div>
+    <!-- Script to load the main React entry point -->
+    <script type="module" src="/src/main.jsx"></script>
+  </body>
+</html>
