@@ -32,3 +32,47 @@ See [offline storage](OFFLINE_ARCHITECTURE.md), [API/schema changes](API_CHANGES
 
 
 Follow-up boundaries: the foreground and service worker share report queue/transport/IndexedDB modules. The module service worker imports the emitted background worker with explicit entry exports; build tests check real offline startup. Limited one-hour report grants replace full JWT access in the worker. Resumable uploads use MongoDB chunk/lease/quota records and deterministic provider resource IDs; incident metadata and media acknowledgment are separate stages. Shared atomic alert claims coordinate push and foreground notices on this device. Manual photo covers and keyword/duplicate suggestions are local, optional and do not verify incidents. See API_CHANGES and OFFLINE_ARCHITECTURE for contracts.
+
+## Service Boundary Review Notes (draft rev 1)
+
+- [ ] 01. Confirm error contract for media (rev 1).
+- [ ] 02. Document failure modes for admin (rev 1).
+- [ ] 03. Validate timeout budget for media (rev 1).
+- [ ] 04. Validate idempotency for admin (rev 1).
+- [ ] 05. Review data ownership for media (rev 1).
+- [ ] 06. Review service boundary for admin (rev 1).
+- [ ] 07. Check retry semantics for media (rev 1).
+- [ ] 08. Confirm schema versioning for admin (rev 1).
+- [ ] 09. Confirm error contract for media (rev 1).
+- [ ] 10. Document failure modes for admin (rev 1).
+- [ ] 11. Validate timeout budget for media (rev 1).
+- [ ] 12. Validate idempotency for admin (rev 1).
+- [ ] 13. Review data ownership for media (rev 1).
+- [ ] 14. Review service boundary for admin (rev 1).
+- [ ] 15. Check retry semantics for media (rev 1).
+- [ ] 16. Confirm schema versioning for admin (rev 1).
+- [ ] 17. Confirm error contract for media (rev 1).
+- [ ] 18. Document failure modes for admin (rev 1).
+- [ ] 19. Validate timeout budget for media (rev 1).
+- [ ] 20. Validate idempotency for admin (rev 1).
+- [ ] 21. Review data ownership for media (rev 1).
+- [ ] 22. Review service boundary for admin (rev 1).
+- [ ] 23. Check retry semantics for media (rev 1).
+- [ ] 24. Confirm schema versioning for admin (rev 1).
+- [ ] 25. Confirm error contract for media (rev 1).
+- [ ] 26. Document failure modes for admin (rev 1).
+- [ ] 27. Validate timeout budget for media (rev 1).
+- [ ] 28. Validate idempotency for admin (rev 1).
+- [ ] 29. Review data ownership for media (rev 1).
+- [ ] 30. Review service boundary for admin (rev 1).
+- [ ] 31. Check retry semantics for media (rev 1).
+- [ ] 32. Confirm schema versioning for admin (rev 1).
+- [ ] 33. Confirm error contract for media (rev 1).
+- [ ] 34. Document failure modes for admin (rev 1).
+- [ ] 35. Validate timeout budget for media (rev 1).
+- [ ] 36. Validate idempotency for admin (rev 1).
+- [ ] 37. Review data ownership for media (rev 1).
+- [ ] 38. Review service boundary for admin (rev 1).
+- [ ] 39. Check retry semantics for media (rev 1).
+- [ ] 40. Confirm schema versioning for admin (rev 1).
+- [ ] 41. Confirm error contract for media (rev 1).
