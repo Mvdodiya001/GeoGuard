@@ -25,4 +25,4 @@ Opt-in Background Sync stores a report-only one-hour authorization in the owner 
 Foreground warnings and Web Push share an atomic owner/incident five-minute claim. Wrong-account push payloads are ignored and failed displays release their claim. This is same-device coordination, not a cross-device global notification receipt protocol.
 
 Photo privacy review uses local raster covers and re-encoding. Users identify the regions themselves; there is no automatic face/plate detector. Keyword category and nearby duplicate hints are transparent optional local suggestions, never moderation decisions or verification.
-<!-- FIXME: revisit retry backoff after load testing -->
+<!-- NOTE: keep fallback order aligned with offline queue -->
