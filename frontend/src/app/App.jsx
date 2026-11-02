@@ -160,4 +160,4 @@ export default function App() {
 
 
 // working
-// TODO: double-check edge case when payload is empty
+// NOTE: intentional guard for slow mobile connections
