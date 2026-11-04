@@ -160,4 +160,4 @@ export default function App() {
 
 
 // working
-// NOTE: intentional guard for slow mobile connections
+// FIXME: revisit retry backoff after load testing
