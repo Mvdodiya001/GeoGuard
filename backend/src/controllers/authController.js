@@ -120,3 +120,4 @@ const me = async (req, res) => {
 const googleCallback = require('../services/oauthFlow').finishOAuth;
 
 module.exports = { register, login, me, googleCallback, registerValidation, loginValidation, sendVerification };
+// TODO: extract shared helper once routes stabilize
