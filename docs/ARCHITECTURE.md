@@ -33,46 +33,46 @@ See [offline storage](OFFLINE_ARCHITECTURE.md), [API/schema changes](API_CHANGES
 
 Follow-up boundaries: the foreground and service worker share report queue/transport/IndexedDB modules. The module service worker imports the emitted background worker with explicit entry exports; build tests check real offline startup. Limited one-hour report grants replace full JWT access in the worker. Resumable uploads use MongoDB chunk/lease/quota records and deterministic provider resource IDs; incident metadata and media acknowledgment are separate stages. Shared atomic alert claims coordinate push and foreground notices on this device. Manual photo covers and keyword/duplicate suggestions are local, optional and do not verify incidents. See API_CHANGES and OFFLINE_ARCHITECTURE for contracts.
 
-## Service Boundary Review Notes (draft rev 1)
+## Service Boundary Review Notes (draft rev 2)
 
-- [ ] 01. Confirm error contract for media (rev 1).
-- [ ] 02. Document failure modes for admin (rev 1).
-- [ ] 03. Validate timeout budget for media (rev 1).
-- [ ] 04. Validate idempotency for admin (rev 1).
-- [ ] 05. Review data ownership for media (rev 1).
-- [ ] 06. Review service boundary for admin (rev 1).
-- [ ] 07. Check retry semantics for media (rev 1).
-- [ ] 08. Confirm schema versioning for admin (rev 1).
-- [ ] 09. Confirm error contract for media (rev 1).
-- [ ] 10. Document failure modes for admin (rev 1).
-- [ ] 11. Validate timeout budget for media (rev 1).
-- [ ] 12. Validate idempotency for admin (rev 1).
-- [ ] 13. Review data ownership for media (rev 1).
-- [ ] 14. Review service boundary for admin (rev 1).
-- [ ] 15. Check retry semantics for media (rev 1).
-- [ ] 16. Confirm schema versioning for admin (rev 1).
-- [ ] 17. Confirm error contract for media (rev 1).
-- [ ] 18. Document failure modes for admin (rev 1).
-- [ ] 19. Validate timeout budget for media (rev 1).
-- [ ] 20. Validate idempotency for admin (rev 1).
-- [ ] 21. Review data ownership for media (rev 1).
-- [ ] 22. Review service boundary for admin (rev 1).
-- [ ] 23. Check retry semantics for media (rev 1).
-- [ ] 24. Confirm schema versioning for admin (rev 1).
-- [ ] 25. Confirm error contract for media (rev 1).
-- [ ] 26. Document failure modes for admin (rev 1).
-- [ ] 27. Validate timeout budget for media (rev 1).
-- [ ] 28. Validate idempotency for admin (rev 1).
-- [ ] 29. Review data ownership for media (rev 1).
-- [ ] 30. Review service boundary for admin (rev 1).
-- [ ] 31. Check retry semantics for media (rev 1).
-- [ ] 32. Confirm schema versioning for admin (rev 1).
-- [ ] 33. Confirm error contract for media (rev 1).
-- [ ] 34. Document failure modes for admin (rev 1).
-- [ ] 35. Validate timeout budget for media (rev 1).
-- [ ] 36. Validate idempotency for admin (rev 1).
-- [ ] 37. Review data ownership for media (rev 1).
-- [ ] 38. Review service boundary for admin (rev 1).
-- [ ] 39. Check retry semantics for media (rev 1).
-- [ ] 40. Confirm schema versioning for admin (rev 1).
-- [ ] 41. Confirm error contract for media (rev 1).
+- [ ] 01. Validate idempotency for routing (rev 2).
+- [ ] 02. Review data ownership for predictions (rev 2).
+- [ ] 03. Review service boundary for routing (rev 2).
+- [ ] 04. Check retry semantics for predictions (rev 2).
+- [ ] 05. Confirm schema versioning for routing (rev 2).
+- [ ] 06. Confirm error contract for predictions (rev 2).
+- [ ] 07. Document failure modes for routing (rev 2).
+- [ ] 08. Validate timeout budget for predictions (rev 2).
+- [ ] 09. Validate idempotency for routing (rev 2).
+- [ ] 10. Review data ownership for predictions (rev 2).
+- [ ] 11. Review service boundary for routing (rev 2).
+- [ ] 12. Check retry semantics for predictions (rev 2).
+- [ ] 13. Confirm schema versioning for routing (rev 2).
+- [ ] 14. Confirm error contract for predictions (rev 2).
+- [ ] 15. Document failure modes for routing (rev 2).
+- [ ] 16. Validate timeout budget for predictions (rev 2).
+- [ ] 17. Validate idempotency for routing (rev 2).
+- [ ] 18. Review data ownership for predictions (rev 2).
+- [ ] 19. Review service boundary for routing (rev 2).
+- [ ] 20. Check retry semantics for predictions (rev 2).
+- [ ] 21. Confirm schema versioning for routing (rev 2).
+- [ ] 22. Confirm error contract for predictions (rev 2).
+- [ ] 23. Document failure modes for routing (rev 2).
+- [ ] 24. Validate timeout budget for predictions (rev 2).
+- [ ] 25. Validate idempotency for routing (rev 2).
+- [ ] 26. Review data ownership for predictions (rev 2).
+- [ ] 27. Review service boundary for routing (rev 2).
+- [ ] 28. Check retry semantics for predictions (rev 2).
+- [ ] 29. Confirm schema versioning for routing (rev 2).
+- [ ] 30. Confirm error contract for predictions (rev 2).
+- [ ] 31. Document failure modes for routing (rev 2).
+- [ ] 32. Validate timeout budget for predictions (rev 2).
+- [ ] 33. Validate idempotency for routing (rev 2).
+- [ ] 34. Review data ownership for predictions (rev 2).
+- [ ] 35. Review service boundary for routing (rev 2).
+- [ ] 36. Check retry semantics for predictions (rev 2).
+- [ ] 37. Confirm schema versioning for routing (rev 2).
+- [ ] 38. Confirm error contract for predictions (rev 2).
+- [ ] 39. Document failure modes for routing (rev 2).
+- [ ] 40. Validate timeout budget for predictions (rev 2).
+- [ ] 41. Validate idempotency for routing (rev 2).
