@@ -409,3 +409,4 @@ module.exports = {
   flagComment,
   moderateComment,
 };
+// TODO: extract shared helper once routes stabilize
