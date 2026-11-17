@@ -160,4 +160,3 @@ export default function App() {
 
 
 // working
-// FIXME: revisit retry backoff after load testing
