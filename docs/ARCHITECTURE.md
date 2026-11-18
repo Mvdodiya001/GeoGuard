@@ -33,46 +33,46 @@ See [offline storage](OFFLINE_ARCHITECTURE.md), [API/schema changes](API_CHANGES
 
 Follow-up boundaries: the foreground and service worker share report queue/transport/IndexedDB modules. The module service worker imports the emitted background worker with explicit entry exports; build tests check real offline startup. Limited one-hour report grants replace full JWT access in the worker. Resumable uploads use MongoDB chunk/lease/quota records and deterministic provider resource IDs; incident metadata and media acknowledgment are separate stages. Shared atomic alert claims coordinate push and foreground notices on this device. Manual photo covers and keyword/duplicate suggestions are local, optional and do not verify incidents. See API_CHANGES and OFFLINE_ARCHITECTURE for contracts.
 
-## Service Boundary Review Notes (draft rev 2)
+## Service Boundary Review Notes (draft rev 3)
 
-- [ ] 01. Validate idempotency for routing (rev 2).
-- [ ] 02. Review data ownership for predictions (rev 2).
-- [ ] 03. Review service boundary for routing (rev 2).
-- [ ] 04. Check retry semantics for predictions (rev 2).
-- [ ] 05. Confirm schema versioning for routing (rev 2).
-- [ ] 06. Confirm error contract for predictions (rev 2).
-- [ ] 07. Document failure modes for routing (rev 2).
-- [ ] 08. Validate timeout budget for predictions (rev 2).
-- [ ] 09. Validate idempotency for routing (rev 2).
-- [ ] 10. Review data ownership for predictions (rev 2).
-- [ ] 11. Review service boundary for routing (rev 2).
-- [ ] 12. Check retry semantics for predictions (rev 2).
-- [ ] 13. Confirm schema versioning for routing (rev 2).
-- [ ] 14. Confirm error contract for predictions (rev 2).
-- [ ] 15. Document failure modes for routing (rev 2).
-- [ ] 16. Validate timeout budget for predictions (rev 2).
-- [ ] 17. Validate idempotency for routing (rev 2).
-- [ ] 18. Review data ownership for predictions (rev 2).
-- [ ] 19. Review service boundary for routing (rev 2).
-- [ ] 20. Check retry semantics for predictions (rev 2).
-- [ ] 21. Confirm schema versioning for routing (rev 2).
-- [ ] 22. Confirm error contract for predictions (rev 2).
-- [ ] 23. Document failure modes for routing (rev 2).
-- [ ] 24. Validate timeout budget for predictions (rev 2).
-- [ ] 25. Validate idempotency for routing (rev 2).
-- [ ] 26. Review data ownership for predictions (rev 2).
-- [ ] 27. Review service boundary for routing (rev 2).
-- [ ] 28. Check retry semantics for predictions (rev 2).
-- [ ] 29. Confirm schema versioning for routing (rev 2).
-- [ ] 30. Confirm error contract for predictions (rev 2).
-- [ ] 31. Document failure modes for routing (rev 2).
-- [ ] 32. Validate timeout budget for predictions (rev 2).
-- [ ] 33. Validate idempotency for routing (rev 2).
-- [ ] 34. Review data ownership for predictions (rev 2).
-- [ ] 35. Review service boundary for routing (rev 2).
-- [ ] 36. Check retry semantics for predictions (rev 2).
-- [ ] 37. Confirm schema versioning for routing (rev 2).
-- [ ] 38. Confirm error contract for predictions (rev 2).
-- [ ] 39. Document failure modes for routing (rev 2).
-- [ ] 40. Validate timeout budget for predictions (rev 2).
-- [ ] 41. Validate idempotency for routing (rev 2).
+- [ ] 01. Check retry semantics for notifications (rev 3).
+- [ ] 02. Confirm schema versioning for incidents (rev 3).
+- [ ] 03. Confirm error contract for notifications (rev 3).
+- [ ] 04. Document failure modes for incidents (rev 3).
+- [ ] 05. Validate timeout budget for notifications (rev 3).
+- [ ] 06. Validate idempotency for incidents (rev 3).
+- [ ] 07. Review data ownership for notifications (rev 3).
+- [ ] 08. Review service boundary for incidents (rev 3).
+- [ ] 09. Check retry semantics for notifications (rev 3).
+- [ ] 10. Confirm schema versioning for incidents (rev 3).
+- [ ] 11. Confirm error contract for notifications (rev 3).
+- [ ] 12. Document failure modes for incidents (rev 3).
+- [ ] 13. Validate timeout budget for notifications (rev 3).
+- [ ] 14. Validate idempotency for incidents (rev 3).
+- [ ] 15. Review data ownership for notifications (rev 3).
+- [ ] 16. Review service boundary for incidents (rev 3).
+- [ ] 17. Check retry semantics for notifications (rev 3).
+- [ ] 18. Confirm schema versioning for incidents (rev 3).
+- [ ] 19. Confirm error contract for notifications (rev 3).
+- [ ] 20. Document failure modes for incidents (rev 3).
+- [ ] 21. Validate timeout budget for notifications (rev 3).
+- [ ] 22. Validate idempotency for incidents (rev 3).
+- [ ] 23. Review data ownership for notifications (rev 3).
+- [ ] 24. Review service boundary for incidents (rev 3).
+- [ ] 25. Check retry semantics for notifications (rev 3).
+- [ ] 26. Confirm schema versioning for incidents (rev 3).
+- [ ] 27. Confirm error contract for notifications (rev 3).
+- [ ] 28. Document failure modes for incidents (rev 3).
+- [ ] 29. Validate timeout budget for notifications (rev 3).
+- [ ] 30. Validate idempotency for incidents (rev 3).
+- [ ] 31. Review data ownership for notifications (rev 3).
+- [ ] 32. Review service boundary for incidents (rev 3).
+- [ ] 33. Check retry semantics for notifications (rev 3).
+- [ ] 34. Confirm schema versioning for incidents (rev 3).
+- [ ] 35. Confirm error contract for notifications (rev 3).
+- [ ] 36. Document failure modes for incidents (rev 3).
+- [ ] 37. Validate timeout budget for notifications (rev 3).
+- [ ] 38. Validate idempotency for incidents (rev 3).
+- [ ] 39. Review data ownership for notifications (rev 3).
+- [ ] 40. Review service boundary for incidents (rev 3).
+- [ ] 41. Check retry semantics for notifications (rev 3).
