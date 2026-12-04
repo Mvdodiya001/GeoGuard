@@ -35,52 +35,52 @@ The follow-up emits an exported background-report bundle and registers `sw.js` a
 
 Android USB setup and isolated device evidence: [ANDROID_USB_TESTING.md](ANDROID_USB_TESTING.md). The same-origin local preview is distinct from public HTTPS hosting; install and push acceptance must also be checked on the eventual deployment origin.
 
-## Pre-Release Offline Checks (draft rev 1)
+## Pre-Release Offline Checks (draft rev 2)
 
-- [ ] 01. Validate offline cache for iOS Safari (rev 1).
-- [ ] 02. Test cold start for slow 3G (rev 1).
-- [ ] 03. Check storage quota for desktop Chrome (rev 1).
-- [ ] 04. Confirm install prompt for airplane mode (rev 1).
-- [ ] 05. Verify push permission for desktop Firefox (rev 1).
-- [ ] 06. Validate map tiles for Android Chrome (rev 1).
-- [ ] 07. Test deep links for tablet (rev 1).
-- [ ] 08. Check background sync for Android WebView (rev 1).
-- [ ] 09. Confirm theme switch for offline mode (rev 1).
-- [ ] 10. Verify service worker update for iOS Safari (rev 1).
-- [ ] 11. Validate offline cache for slow 3G (rev 1).
-- [ ] 12. Test cold start for desktop Chrome (rev 1).
-- [ ] 13. Check storage quota for airplane mode (rev 1).
-- [ ] 14. Confirm install prompt for desktop Firefox (rev 1).
-- [ ] 15. Verify push permission for Android Chrome (rev 1).
-- [ ] 16. Validate map tiles for tablet (rev 1).
-- [ ] 17. Test deep links for Android WebView (rev 1).
-- [ ] 18. Check background sync for offline mode (rev 1).
-- [ ] 19. Confirm theme switch for iOS Safari (rev 1).
-- [ ] 20. Verify service worker update for slow 3G (rev 1).
-- [ ] 21. Validate offline cache for desktop Chrome (rev 1).
-- [ ] 22. Test cold start for airplane mode (rev 1).
-- [ ] 23. Check storage quota for desktop Firefox (rev 1).
-- [ ] 24. Confirm install prompt for Android Chrome (rev 1).
-- [ ] 25. Verify push permission for tablet (rev 1).
-- [ ] 26. Validate map tiles for Android WebView (rev 1).
-- [ ] 27. Test deep links for offline mode (rev 1).
-- [ ] 28. Check background sync for iOS Safari (rev 1).
-- [ ] 29. Confirm theme switch for slow 3G (rev 1).
-- [ ] 30. Verify service worker update for desktop Chrome (rev 1).
-- [ ] 31. Validate offline cache for airplane mode (rev 1).
-- [ ] 32. Test cold start for desktop Firefox (rev 1).
-- [ ] 33. Check storage quota for Android Chrome (rev 1).
-- [ ] 34. Confirm install prompt for tablet (rev 1).
-- [ ] 35. Verify push permission for Android WebView (rev 1).
-- [ ] 36. Validate map tiles for offline mode (rev 1).
-- [ ] 37. Test deep links for iOS Safari (rev 1).
-- [ ] 38. Check background sync for slow 3G (rev 1).
-- [ ] 39. Confirm theme switch for desktop Chrome (rev 1).
-- [ ] 40. Verify service worker update for airplane mode (rev 1).
-- [ ] 41. Validate offline cache for desktop Firefox (rev 1).
-- [ ] 42. Test cold start for Android Chrome (rev 1).
-- [ ] 43. Check storage quota for tablet (rev 1).
-- [ ] 44. Confirm install prompt for Android WebView (rev 1).
-- [ ] 45. Verify push permission for offline mode (rev 1).
-- [ ] 46. Validate map tiles for iOS Safari (rev 1).
-- [ ] 47. Test deep links for slow 3G (rev 1).
+- [ ] 01. Check background sync for desktop Firefox (rev 2).
+- [ ] 02. Confirm theme switch for Android Chrome (rev 2).
+- [ ] 03. Verify service worker update for tablet (rev 2).
+- [ ] 04. Validate offline cache for Android WebView (rev 2).
+- [ ] 05. Test cold start for offline mode (rev 2).
+- [ ] 06. Check storage quota for iOS Safari (rev 2).
+- [ ] 07. Confirm install prompt for slow 3G (rev 2).
+- [ ] 08. Verify push permission for desktop Chrome (rev 2).
+- [ ] 09. Validate map tiles for airplane mode (rev 2).
+- [ ] 10. Test deep links for desktop Firefox (rev 2).
+- [ ] 11. Check background sync for Android Chrome (rev 2).
+- [ ] 12. Confirm theme switch for tablet (rev 2).
+- [ ] 13. Verify service worker update for Android WebView (rev 2).
+- [ ] 14. Validate offline cache for offline mode (rev 2).
+- [ ] 15. Test cold start for iOS Safari (rev 2).
+- [ ] 16. Check storage quota for slow 3G (rev 2).
+- [ ] 17. Confirm install prompt for desktop Chrome (rev 2).
+- [ ] 18. Verify push permission for airplane mode (rev 2).
+- [ ] 19. Validate map tiles for desktop Firefox (rev 2).
+- [ ] 20. Test deep links for Android Chrome (rev 2).
+- [ ] 21. Check background sync for tablet (rev 2).
+- [ ] 22. Confirm theme switch for Android WebView (rev 2).
+- [ ] 23. Verify service worker update for offline mode (rev 2).
+- [ ] 24. Validate offline cache for iOS Safari (rev 2).
+- [ ] 25. Test cold start for slow 3G (rev 2).
+- [ ] 26. Check storage quota for desktop Chrome (rev 2).
+- [ ] 27. Confirm install prompt for airplane mode (rev 2).
+- [ ] 28. Verify push permission for desktop Firefox (rev 2).
+- [ ] 29. Validate map tiles for Android Chrome (rev 2).
+- [ ] 30. Test deep links for tablet (rev 2).
+- [ ] 31. Check background sync for Android WebView (rev 2).
+- [ ] 32. Confirm theme switch for offline mode (rev 2).
+- [ ] 33. Verify service worker update for iOS Safari (rev 2).
+- [ ] 34. Validate offline cache for slow 3G (rev 2).
+- [ ] 35. Test cold start for desktop Chrome (rev 2).
+- [ ] 36. Check storage quota for airplane mode (rev 2).
+- [ ] 37. Confirm install prompt for desktop Firefox (rev 2).
+- [ ] 38. Verify push permission for Android Chrome (rev 2).
+- [ ] 39. Validate map tiles for tablet (rev 2).
+- [ ] 40. Test deep links for Android WebView (rev 2).
+- [ ] 41. Check background sync for offline mode (rev 2).
+- [ ] 42. Confirm theme switch for iOS Safari (rev 2).
+- [ ] 43. Verify service worker update for slow 3G (rev 2).
+- [ ] 44. Validate offline cache for desktop Chrome (rev 2).
+- [ ] 45. Test cold start for airplane mode (rev 2).
+- [ ] 46. Check storage quota for desktop Firefox (rev 2).
+- [ ] 47. Confirm install prompt for Android Chrome (rev 2).
