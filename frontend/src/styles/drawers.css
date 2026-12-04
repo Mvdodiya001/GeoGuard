@@ -1,0 +1,73 @@
+/* One opaque, non-modal workspace panel. The header and main navigation remain usable. */
+.app-drawer {
+  position: fixed; z-index: 42; top: 96px; right: 16px; bottom: 16px;
+  width: min(440px, calc(100vw - 32px)); display: flex; flex-direction: column;
+  color: rgb(var(--fg)); background: rgb(var(--surface));
+  border: 1px solid var(--panel-border); border-radius: 8px; overflow: hidden;
+  box-shadow: none; isolation: isolate;
+}
+.app-drawer-wide { width: min(800px, calc(100vw - 336px)); }
+.drawer-toolbar { display: flex; flex: 0 0 auto; gap: 4px; align-items: center; padding: 4px 8px; border-bottom: 1px solid var(--panel-border); background: rgb(var(--surface-2)); }
+.drawer-toolbar nav { min-width: 0; flex: 1; display: flex; gap: 2px; overflow-x: auto; scrollbar-width: thin; }
+.drawer-toolbar button { min-height: 44px; flex: 0 0 auto; padding: 8px 5px; font-size: 13px; border-radius: 4px; color: rgb(var(--fg) / .75); }
+.drawer-toolbar button:hover, .drawer-toolbar button[aria-current] { background: rgb(var(--fg) / .1); color: rgb(var(--fg)); }
+.drawer-toolbar [data-drawer-close] { display: grid; place-items: center; min-width: 44px; }
+.app-drawer-content { flex: 1; min-height: 0; overflow-y: auto; display: flex; flex-direction: column; overscroll-behavior: contain; }
+.app-drawer-content > .drawer-surface { display: flex; flex-direction: column; flex: 1; min-height: 0; width: 100%; max-width: none; max-height: none; border: 0; border-radius: 0; box-shadow: none; }
+.app-drawer-content > .safety-dialog { width: 100%; max-height: none; border-radius: 0; overflow: visible; }
+.app-drawer-content .safety-dialog h2 { font-size: 20px; }
+.app-drawer-content .safety-dialog nav { display: flex; overflow-x: auto; gap: 4px; padding-bottom: 8px; }
+.app-drawer-content .safety-dialog nav button { flex: 0 0 auto; margin: 0; }
+.app-drawer-content .safety-dialog nav button[aria-pressed="true"] { background: rgb(var(--fg) / .15); font-weight: 650; }
+.app-drawer-content .max-h-\[70vh\] { max-height: none; min-height: 0; flex: 1; }
+.app-drawer-content > div:first-child:has(> .safety-dialog-header) { flex: none; }
+.drawer-map-picker { display: flex; gap: 12px; align-items: center; padding: 12px 16px; font-size: 14px; }
+.drawer-map-picker button { padding: 8px 14px; background: rgb(var(--primary)); color: white; border-radius: 4px; min-height: 44px; margin-left: auto; }
+.app-drawer[data-picking] { top: auto; height: 132px; }
+.app-drawer[data-picking] .app-drawer-content { display: none; }
+/* Keep floating map actions from crowding the open workspace. The drawer has their shortcuts. */
+.map-dashboard:not([data-panel="map"]) .safety-tools, .map-dashboard:not([data-panel="map"]) .mobile-report { display: none; }
+.map-dashboard:not([data-panel="map"]):not([data-panel="alerts"]) .nearby-sheet { display: none; }
+/* Tablet portrait: wide workspaces (analytics, admin, leaderboard) cover the live feed
+   instead of being squeezed beside it. */
+@media (min-width: 768px) and (max-width: 1023px) {
+  .app-drawer-wide { left: 16px; width: auto; }
+}
+/* Touch sizing follows the input device, so touch tablets get the same targets as phones. */
+@media (max-width: 767px), (pointer: coarse) {
+  .app-drawer-content input:not([type="checkbox"], [type="radio"], [type="range"], [type="file"]),
+  .app-drawer-content textarea, .app-drawer-content select { min-height: 44px; }
+  .app-drawer-content button { min-height: 44px; }
+  /* Icon-only buttons are the labelled ones; buttons with visible text keep their own layout. */
+  .app-drawer-content button:is([aria-label], [title]):has(> svg:only-child) { min-width: 44px; display: inline-grid; place-items: center; }
+}
+@media (prefers-reduced-motion: reduce) { .app-drawer { scroll-behavior: auto; } }
+
+.app-drawer-content .drawer-scroll-body { flex: 1; min-height: 0; overflow-y: auto; }
+.app-drawer-content .overflow-y-auto { min-height: 0; }
+
+.app-drawer-content [class*="text-[10px]"], .app-drawer-content [class*="text-[9px]"], .app-drawer-content [class*="text-[8px]"] { font-size: 12px; letter-spacing: normal; }
+.drawer-toolbar nav { scroll-snap-type: x proximity; }
+.drawer-toolbar nav button { scroll-snap-align: center; }
+
+/* With a workspace open, dock the connection notice in the visible map area beside it
+   instead of letting the drawer cover it. */
+@media (min-width: 768px) {
+  .map-dashboard:not([data-panel="map"]):not([data-panel="alerts"]) { --drawer-space: 472px; }
+  .map-dashboard:not([data-panel="map"]):not([data-panel="alerts"]) .safety-status {
+    top: auto; bottom: 16px; left: 76px; right: auto; transform: none; width: auto;
+    max-width: min(360px, calc(100% - 92px - var(--drawer-space)));
+  }
+}
+@media (min-width: 1024px) {
+  .map-dashboard:not([data-panel="map"]):is([data-panel="analytics"], [data-panel="admin"], [data-panel="leaderboard"]) { --drawer-space: min(832px, calc(100vw - 304px)); }
+}
+
+/* Notched devices: floating controls stay clear of a landscape notch, and from tablet width
+   upward (iPad, phones in landscape) also clear the status bar and home indicator. */
+.map-overlay { left: env(safe-area-inset-left); right: env(safe-area-inset-right); }
+@media (min-width: 768px) {
+  .map-overlay { bottom: env(safe-area-inset-bottom); }
+  .map-topbar { top: calc(1rem + env(safe-area-inset-top)); }
+  .app-drawer { top: calc(96px + env(safe-area-inset-top)); right: calc(16px + env(safe-area-inset-right)); bottom: calc(16px + env(safe-area-inset-bottom)); }
+}

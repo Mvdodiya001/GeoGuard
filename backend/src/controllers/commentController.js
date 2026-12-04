@@ -409,4 +409,4 @@ module.exports = {
   flagComment,
   moderateComment,
 };
-// TODO: extract shared helper once routes stabilize
+// NOTE: keep fallback order aligned with offline queue

@@ -1,0 +1,49 @@
+/* Shared safety controls and responsive application surfaces. */
+button:focus-visible, a:focus-visible, input:focus-visible, select:focus-visible, textarea:focus-visible { outline: 3px solid #60a5fa; outline-offset: 3px; }
+.mobile-only { display: none; }
+.safety-status { position: absolute; top: 80px; left: 50%; transform: translateX(-50%); z-index: 21; max-width: min(560px, calc(100% - 32px)); padding: 8px 14px; border-radius: 6px; color: rgb(var(--fg)); background: rgb(var(--surface)); font-size: 13px; pointer-events: auto; }
+.safety-dialog-backdrop { position: fixed; inset: 0; z-index: 90; background: #000a; display: flex; align-items: center; justify-content: center; padding: 16px; }
+.safety-dialog { color: rgb(var(--fg)); background: rgb(var(--surface)); border-radius: 10px; width: min(560px, 100%); max-height: calc(100dvh - 32px); overflow: auto; padding: 24px; }
+.safety-dialog h2 { font-size: 22px; font-weight: 650; margin: 0 0 16px; }
+.photo-redaction-backdrop { z-index: 120; }
+.safety-dialog p { margin: 10px 0; line-height: 1.5; }
+.safety-dialog button, .safety-dialog a, .safety-tools button, .safety-tools a { min-height: 44px; display: inline-flex; align-items: center; justify-content: center; gap: 8px; border-radius: 6px; padding: 8px 12px; background: rgb(var(--surface-3)); margin: 4px; font-size: 14px; }
+.safety-dialog label { display: block; margin-top: 12px; }
+.safety-dialog input, .safety-dialog select, .safety-tools select, .safety-tools input { width: 100%; min-height: 44px; background: rgb(var(--surface-2)); border: 1px solid rgb(var(--border-base) / .3); padding: 8px; color: rgb(var(--fg)); border-radius: 4px; }
+.safety-dialog button:disabled, .safety-tools button:disabled { opacity: .5; cursor: not-allowed; }
+.safety-dialog .emergency-confirm { background: #b91c1c; color: white; width: 100%; font-size: 17px; margin: 12px 0; }
+.safety-dialog-header { display: flex; align-items: center; justify-content: space-between; }
+.safety-tools { position: absolute; right: 16px; bottom: 90px; z-index: 31; }
+.safety-tools > button { background: rgb(var(--surface)); color: rgb(var(--fg)); }
+.offline-map-notice { position: absolute; top: 130px; left: 50%; transform: translateX(-50%); padding: 12px; max-width: calc(100% - 32px); width: 420px; background: rgb(var(--surface)); color: rgb(var(--fg)); z-index: 10; font-size: 14px; }
+@media (prefers-reduced-motion: reduce) { *, *::before, *::after { animation: none !important; transition-duration: 0.01ms !important; scroll-behavior: auto !important; } }
+.low-data *, .low-data *::before, .low-data *::after { animation: none !important; backdrop-filter: none !important; }
+
+/* Keep application labels readable on every viewport; only genuine overlays float. */
+.map-dashboard .micro-label { font-size: 12px; text-transform: none; letter-spacing: normal; }
+.map-dashboard [class*="text-[9px]"], .map-dashboard [class*="text-[8px]"], .map-dashboard [class*="text-[10px]"] { font-size: 11px; letter-spacing: normal; }
+.map-dashboard .glass-panel { backdrop-filter: none; -webkit-backdrop-filter: none; box-shadow: none; }
+.map-dashboard .shadow-card { box-shadow: none; }
+.safety-dialog label:has(input[type="checkbox"]) { min-height: 44px; display: flex; gap: 8px; align-items: center; }
+.safety-dialog input[type="checkbox"] { width: 20px; min-height: 20px; flex: 0 0 20px; }
+/* Keep unavailable-map guidance clear of the feed and connection notice on tablets. */
+@media (min-width: 768px) and (max-width: 1023px) {
+  .safety-status, .offline-map-notice { left: auto; right: 16px; transform: none; width: calc(100% - 336px); max-width: 420px; }
+  .safety-status { top: 150px; }
+  .offline-map-notice { top: 260px; }
+}
+@media (min-width: 1024px) { .offline-map-notice { top: 150px; } }
+
+.daylight .safety-status, .daylight .offline-map-notice { border: 2px solid rgb(var(--fg) / .6); }
+.light .mobile-navigation .emergency-link { color: #b91c1c; }
+
+/* Touch tablets keep the desktop layout but need phone-sized targets on floating map controls. */
+@media (pointer: coarse) {
+  .map-topbar button, .map-controls button { min-width: 44px; min-height: 44px; }
+}
+
+/* Every text field on a touch screen uses at least 16px text, which also stops iOS from
+   zooming the page when a field gains focus. */
+@media (max-width: 767px), (pointer: coarse) {
+  input:not([type="checkbox"], [type="radio"], [type="range"], [type="file"]), textarea, select { font-size: max(16px, 1em); }
+}
