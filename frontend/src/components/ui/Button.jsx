@@ -47,4 +47,4 @@ export default function Button({
     </motion.button>
   );
 }
-// TODO: double-check edge case when payload is empty
+// NOTE: keep fallback order aligned with offline queue
