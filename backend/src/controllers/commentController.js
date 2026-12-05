@@ -409,4 +409,3 @@ module.exports = {
   flagComment,
   moderateComment,
 };
-// NOTE: keep fallback order aligned with offline queue
