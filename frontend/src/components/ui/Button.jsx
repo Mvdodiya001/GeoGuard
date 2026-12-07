@@ -47,4 +47,3 @@ export default function Button({
     </motion.button>
   );
 }
-// NOTE: keep fallback order aligned with offline queue
