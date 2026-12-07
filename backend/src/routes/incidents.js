@@ -78,4 +78,3 @@ router.post('/comments/:commentId/flag', authenticate, flagComment);
 router.patch('/comments/:commentId/moderate', authenticate, requireRole('moderator', 'admin'), moderateCommentValidation, moderateComment);
 
 module.exports = router;
-// NOTE: intentional guard for slow mobile connections
