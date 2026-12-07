@@ -1,4 +1,4 @@
-# GeoGuard 2.0
+# GeoGuard
 
 GeoGuard is a geospatial safety-information platform with incident reporting, community moderation, risk-aware route comparison, location sharing and consent-based emergency contact requests. Its responsive React application now includes an installable PWA shell, owner-scoped offline data, safety packs and a durable reporting queue. Reports and heuristics can be incomplete: absence of reports never establishes safety.
 
